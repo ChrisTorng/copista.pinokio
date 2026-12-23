@@ -29,3 +29,7 @@ The app clones upstream under `app/source` and creates a Python 3.12 virtual env
 
 Upstream: https://github.com/kobimusic/copisteria
 Models: https://huggingface.co/collections/kobimusic/copista-6ac3033f1a779b0c63ad41a9
+
+## License
+
+The original software and documentation authored for this repository are licensed under the [MIT License](LICENSE). Third-party code, dependencies, models, datasets, taxonomic data, images, media, tutorial materials, and other content retain their own licenses and are not relicensed by this notice. User content, private records, credentials and personal data are not included in this license grant. Upstream repositories, model weights, and dependencies retain their original terms; MIT applies only to original launcher, glue code and documentation.
