@@ -1,5 +1,9 @@
 # Copista / Copisteria — unofficial Pinokio launcher
 
+![Project preview](docs/project-preview.webp)
+
+Actual local form with a synthetic example image selected; inference not run.
+
 Local optical music recognition web UI built on [KobiMusic Copisteria](https://github.com/kobimusic/copisteria).
 
 1. In Pinokio, **Download from URL**: https://github.com/ChrisTorng/copista.pinokio
